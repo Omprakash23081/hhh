@@ -1,0 +1,28 @@
+<svg
+  width="64"
+  height="64"
+  viewBox="0 0 64 64"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M16 0H48C51.3137 0 54 2.68629 54 6V58C54 61.3137 51.3137 64 48 64H16C12.6863 64 10 61.3137 10 58V6C10 2.68629 12.6863 0 16 0Z"
+    fill="#E0E0E0"
+  />
+  <path
+    d="M54 6L36 6V24H54V6Z"
+    fill="#B0BEC5"
+  />
+  <path
+    d="M36 6V0H16C12.6863 0 10 2.68629 10 6V6H36Z"
+    fill="#CFD8DC"
+  />
+  <path
+    d="M16 64H48C50.2091 64 52 62.2091 52 60H12C12 62.2091 13.7909 64 16 64Z"
+    fill="#B0BEC5"
+  />
+  <path
+    d="M22 12H34V14H22V12ZM22 18H34V20H22V18ZM22 24H34V26H22V24Z"
+    fill="#455A64"
+  />
+</svg>
